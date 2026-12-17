@@ -911,5 +911,4 @@ int main() {
     printf("Word count: %d", words + 1);
 
     fclose(fp);
-    return 0;
 }
